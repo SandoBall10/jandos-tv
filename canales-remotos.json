@@ -1,7 +1,7 @@
 {
   "version": "1.5.0",
-  "updated": "2026-11-28",
-  "totalChannels": 53,
+  "updated": "2026-11-29",
+  "totalChannels": 52,
   "description": "Parrilla curada con verificación profunda HLS + CORS para Jandos-TV con Bloque Series 24/7.",
   "channels": [
     {
@@ -94,7 +94,7 @@
       "name": "Congreso TV",
       "category": "NACIONALES",
       "urls": [
-        "http://190.93.224.42/JUSTICIA-TV/index.m3u8"
+        "http://138.121.15.230:9002/CANAL-CONGRESO/index.m3u8"
       ]
     },
     {
@@ -110,8 +110,7 @@
       "name": "L1 MAX (Liga 1 Max)",
       "category": "DEPORTES",
       "urls": [
-        "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8",
-        "http://190.93.224.42/LIGA-1-MAX/index.m3u8"
+        "http://cdn2.ujjina.com:1935/iptvovacion1/liveovacion1tv/playlist.m3u8"
       ]
     },
     {
@@ -1514,20 +1513,12 @@
       "id": 47
     },
     {
-      "name": "Amazonica TV (720p)",
-      "category": "REGIONALES",
-      "urls": [
-        "https://live-evg8.tv360.bitel.com.pe/bitel/amazonicatvSRT/playlist.m3u8"
-      ],
-      "id": 48
-    },
-    {
       "name": "Andes Television (720p)",
       "category": "REGIONALES",
       "urls": [
         "https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8"
       ],
-      "id": 49
+      "id": 48
     },
     {
       "name": "ATV Sur (1080p)",
@@ -1535,7 +1526,7 @@
       "urls": [
         "http://190.93.224.42/ATV-SUR/index.m3u8"
       ],
-      "id": 50
+      "id": 49
     },
     {
       "name": "Bella Abanquina TV (720p)",
@@ -1543,7 +1534,7 @@
       "urls": [
         "https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8"
       ],
-      "id": 51
+      "id": 50
     },
     {
       "name": "Bethel TV (720p)",
@@ -1551,7 +1542,7 @@
       "urls": [
         "https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8"
       ],
-      "id": 52
+      "id": 51
     },
     {
       "name": "Bicolor+ (720p)",
@@ -1559,7 +1550,7 @@
       "urls": [
         "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
       ],
-      "id": 53
+      "id": 52
     }
   ]
 }
