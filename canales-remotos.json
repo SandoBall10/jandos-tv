@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "totalChannels": 54,
   "description": "Parrilla curada con verificación profunda HLS + CORS para Jandos-TV con Bloque Series 24/7.",
   "channels": [
@@ -101,7 +101,8 @@
       "name": "Sol TV",
       "category": "NACIONALES",
       "urls": [
-        "https://5790d294af2dc.streamlock.net/streamtv/streamtv/playlist.m3u8"
+        "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8",
+        "https://cdn.streamhispanatv.net:3409/live/soltvlive.m3u8"
       ]
     },
     {
