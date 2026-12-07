@@ -1,6 +1,6 @@
 {
   "version": "1.5.0",
-  "updated": "2026-12-06",
+  "updated": "2026-12-07",
   "totalChannels": 52,
   "description": "Parrilla curada con verificación profunda HLS + CORS para Jandos-TV con Bloque Series 24/7.",
   "channels": [
@@ -9,8 +9,7 @@
       "name": "Latina Televisión",
       "category": "NACIONALES",
       "urls": [
-        "http://190.93.224.42/LATINA/index.m3u8",
-        "https://redirector.rudo.video/hls-video/567ffde3fa319fadf3419efda25619456231dfea/latina/latina.smil/playlist.m3u8"
+        "http://190.93.224.42/LATINA/index.m3u8"
       ]
     },
     {
