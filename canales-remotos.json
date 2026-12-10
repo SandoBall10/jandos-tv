@@ -1,7 +1,7 @@
 {
   "version": "1.5.0",
   "updated": "2026-12-10",
-  "totalChannels": 52,
+  "totalChannels": 51,
   "description": "Parrilla curada con verificación profunda HLS + CORS para Jandos-TV con Bloque Series 24/7.",
   "channels": [
     {
@@ -51,6 +51,7 @@
       "name": "ATV+",
       "category": "NACIONALES",
       "urls": [
+        "http://45.171.108.253:8888/ATV/index.m3u8",
         "http://190.93.224.42/ATV-PLUS/index.m3u8"
       ]
     },
@@ -1426,20 +1427,12 @@
       "id": 36
     },
     {
-      "name": "AXN Latin America South",
-      "category": "CINE Y CULTURA",
-      "urls": [
-        "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8"
-      ],
-      "id": 37
-    },
-    {
       "name": "Cartoon Network",
       "category": "DIBUJOS Y ANIMACIÓN",
       "urls": [
         "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8"
       ],
-      "id": 38
+      "id": 37
     },
     {
       "name": "Tooncast / Cartoonito",
@@ -1447,7 +1440,7 @@
       "urls": [
         "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8"
       ],
-      "id": 39
+      "id": 38
     },
     {
       "name": "Dreiko TV (Dibujos y Anime Clásico)",
@@ -1455,7 +1448,7 @@
       "urls": [
         "https://cloudvideo.servers10.com:8081/8020/index.m3u8"
       ],
-      "id": 40
+      "id": 39
     },
     {
       "name": "Nick Jr. Latin America (1080p)",
@@ -1463,7 +1456,7 @@
       "urls": [
         "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
       ],
-      "id": 41
+      "id": 40
     },
     {
       "name": "Tooncast (1080p)",
@@ -1471,7 +1464,7 @@
       "urls": [
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8"
       ],
-      "id": 42
+      "id": 41
     },
     {
       "name": "Tooncast SouthAmerica (480p)",
@@ -1479,7 +1472,7 @@
       "urls": [
         "http://190.61.42.218:9000/play/a06i/index.m3u8"
       ],
-      "id": 43
+      "id": 42
     },
     {
       "name": "PiuraTV (720p)",
@@ -1487,7 +1480,7 @@
       "urls": [
         "https://live-evg7.tv360.bitel.com.pe/bitel/piuratvSRT/playlist.m3u8"
       ],
-      "id": 44
+      "id": 43
     },
     {
       "name": "Antena SUR (720p)",
@@ -1495,7 +1488,7 @@
       "urls": [
         "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ],
-      "id": 45
+      "id": 44
     },
     {
       "name": "36 TV Huacho (720p)",
@@ -1503,7 +1496,7 @@
       "urls": [
         "https://live-evg10.tv360.bitel.com.pe/bitel/36tvSRT/playlist.m3u8"
       ],
-      "id": 46
+      "id": 45
     },
     {
       "name": "Agro TV (Peru) (720p)",
@@ -1511,7 +1504,7 @@
       "urls": [
         "https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8"
       ],
-      "id": 47
+      "id": 46
     },
     {
       "name": "Andes Television (720p)",
@@ -1519,7 +1512,7 @@
       "urls": [
         "https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8"
       ],
-      "id": 48
+      "id": 47
     },
     {
       "name": "ATV Sur (1080p)",
@@ -1527,7 +1520,7 @@
       "urls": [
         "http://190.93.224.42/ATV-SUR/index.m3u8"
       ],
-      "id": 49
+      "id": 48
     },
     {
       "name": "Bella Abanquina TV (720p)",
@@ -1535,7 +1528,7 @@
       "urls": [
         "https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8"
       ],
-      "id": 50
+      "id": 49
     },
     {
       "name": "Bethel TV (720p)",
@@ -1543,7 +1536,7 @@
       "urls": [
         "https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8"
       ],
-      "id": 51
+      "id": 50
     },
     {
       "name": "Bicolor+ (720p)",
@@ -1551,7 +1544,7 @@
       "urls": [
         "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
       ],
-      "id": 52
+      "id": 51
     }
   ]
 }
