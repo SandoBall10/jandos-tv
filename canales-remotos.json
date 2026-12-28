@@ -1,7 +1,7 @@
 {
   "version": "1.5.0",
-  "updated": "2026-12-19",
-  "totalChannels": 53,
+  "updated": "2026-12-28",
+  "totalChannels": 52,
   "description": "Parrilla curada con verificación profunda HLS + CORS para Jandos-TV con Bloque Series 24/7.",
   "channels": [
     {
@@ -17,8 +17,7 @@
       "name": "América Televisión",
       "category": "NACIONALES",
       "urls": [
-        "http://38.250.174.39:8199/play/a017/index.m3u8",
-        "http://200.50.155.180:8010/play/PERU01/index.m3u8"
+        "http://38.250.174.39:8199/play/a017/index.m3u8"
       ]
     },
     {
@@ -34,8 +33,7 @@
       "name": "TV Perú",
       "category": "NACIONALES",
       "urls": [
-        "http://181.224.200.5:2277/play/a0dx/index.m3u8",
-        "http://187.102.210.46/TVPERU/index.m3u8"
+        "http://181.224.200.5:2277/play/a0dx/index.m3u8"
       ]
     },
     {
@@ -43,8 +41,7 @@
       "name": "ATV",
       "category": "NACIONALES",
       "urls": [
-        "http://190.93.224.42/ATV/index.m3u8",
-        "http://38.250.174.39:8199/play/a03x/index.m3u8"
+        "http://190.93.224.42/ATV/index.m3u8"
       ]
     },
     {
@@ -76,7 +73,8 @@
       "name": "Exitosa TV",
       "category": "NACIONALES",
       "urls": [
-        "http://187.102.210.46/EXITOSA/index.m3u8"
+        "http://38.250.174.39:8199/play/a03p/index.m3u8",
+        "http://190.93.224.42/EXITOSA/index.m3u8"
       ]
     },
     {
@@ -126,7 +124,8 @@
       "name": "Movistar Deportes",
       "category": "DEPORTES",
       "urls": [
-        "http://186.33.57.100:8000/play/a2m7/index.m3u8"
+        "http://190.93.224.42/RPP/index.m3u8",
+        "http://170.244.209.30:8000/play/a1i8/index.m3u8"
       ]
     },
     {
@@ -1385,20 +1384,12 @@
       "id": 31
     },
     {
-      "name": "TNT Latin America Pacific (1080p)",
-      "category": "CINE Y CULTURA",
-      "urls": [
-        "https://cdnbarinas.tvzamora.com/tnthd/index.m3u8"
-      ],
-      "id": 32
-    },
-    {
       "name": "Space (1080p)",
       "category": "CINE Y CULTURA",
       "urls": [
         "http://45.171.64.30:6060/play/a04n/index.m3u8"
       ],
-      "id": 33
+      "id": 32
     },
     {
       "name": "AMC Series Latin America (1080p)",
@@ -1406,7 +1397,7 @@
       "urls": [
         "http://45.171.64.30:6060/play/a005/index.m3u8"
       ],
-      "id": 34
+      "id": 33
     },
     {
       "name": "AXN Latin America (1080p)",
@@ -1414,7 +1405,7 @@
       "urls": [
         "http://138.121.15.230:9002/AXN/index.m3u8"
       ],
-      "id": 35
+      "id": 34
     },
     {
       "name": "Studio Universal Latin America (1080p)",
@@ -1422,7 +1413,7 @@
       "urls": [
         "http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8"
       ],
-      "id": 36
+      "id": 35
     },
     {
       "name": "Universal TV Latin America (1080p)",
@@ -1430,7 +1421,7 @@
       "urls": [
         "http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8"
       ],
-      "id": 37
+      "id": 36
     },
     {
       "name": "AXN Latin America South",
@@ -1438,7 +1429,7 @@
       "urls": [
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8"
       ],
-      "id": 38
+      "id": 37
     },
     {
       "name": "Cartoon Network",
@@ -1446,7 +1437,7 @@
       "urls": [
         "https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8"
       ],
-      "id": 39
+      "id": 38
     },
     {
       "name": "Tooncast / Cartoonito",
@@ -1454,7 +1445,7 @@
       "urls": [
         "http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8"
       ],
-      "id": 40
+      "id": 39
     },
     {
       "name": "Nick Jr. Latin America (1080p)",
@@ -1462,7 +1453,7 @@
       "urls": [
         "https://streaming.onnethn.com/NICK_JR/playlist.m3u8"
       ],
-      "id": 41
+      "id": 40
     },
     {
       "name": "Tooncast (1080p)",
@@ -1470,7 +1461,7 @@
       "urls": [
         "http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8"
       ],
-      "id": 42
+      "id": 41
     },
     {
       "name": "13 Kids (1080p)",
@@ -1478,7 +1469,7 @@
       "urls": [
         "https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xEU75g/master.m3u8"
       ],
-      "id": 43
+      "id": 42
     },
     {
       "name": "Boomerang (United States) (720p)",
@@ -1486,7 +1477,7 @@
       "urls": [
         "http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8"
       ],
-      "id": 44
+      "id": 43
     },
     {
       "name": "Cartoon Network (United States) [Not 24/7;Geo-blocked]",
@@ -1494,7 +1485,7 @@
       "urls": [
         "https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8"
       ],
-      "id": 45
+      "id": 44
     },
     {
       "name": "Antena SUR (720p)",
@@ -1502,7 +1493,7 @@
       "urls": [
         "https://cloudpro.servidoresdestream.com:8081/8010/index.m3u8"
       ],
-      "id": 46
+      "id": 45
     },
     {
       "name": "Agro TV (Peru) (720p)",
@@ -1510,7 +1501,7 @@
       "urls": [
         "https://live-evg8.tv360.bitel.com.pe/bitel/agroSRT/playlist.m3u8"
       ],
-      "id": 47
+      "id": 46
     },
     {
       "name": "Andes Television (720p)",
@@ -1518,7 +1509,7 @@
       "urls": [
         "https://live-evg7.tv360.bitel.com.pe/bitel/andestvSRT/playlist.m3u8"
       ],
-      "id": 48
+      "id": 47
     },
     {
       "name": "Bethel TV (720p)",
@@ -1526,7 +1517,7 @@
       "urls": [
         "https://alfa.betheltv.tv/srt/3_abr/playlist.m3u8"
       ],
-      "id": 49
+      "id": 48
     },
     {
       "name": "Bicolor+ (720p)",
@@ -1534,7 +1525,7 @@
       "urls": [
         "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorfree_abr/playlist.m3u8"
       ],
-      "id": 50
+      "id": 49
     },
     {
       "name": "America Internacional (720p)",
@@ -1542,7 +1533,7 @@
       "urls": [
         "https://api-ott.americatv.com.pe/loggingmediaurlpassthrough/a.m3u8?ads.gdpr=0&ap=1&app_name=Whale+TV%2B&app_store=Browser&brand_name=&cb=&content_categories=IAB19-29%2CIAB12&content_custom_1_param=OTTera&content_custom_2_param=F%2CM&content_custom_3_param=18-20%2C21-24%2C25-29%2C30-34%2C35-39%2C40-44%2C45-49%2C50-54%2C55-59&content_episode=&content_genre=News&content_id=&content_livestream=1&content_producer_name=OTTera_AmericaTV_AmericaTelevision&content_season=&content_series=&content_title=&coppa=0&device_make=&device_model=&did=&dnt=&dur=&gdpr=1&gdpr_consent=&h=&ic=IAB1&id=10&ip=&language=&lmt=&max_dur=30&min_dur=5&mute=0&partner=whaletv&placement=1&rating=12%2B&skip=0&tag_id=139913&tv_language=&tv_model=&tv_vendor=&ua=&url=&us_privacy=1YNN&version=12&w=&wtv_channel_id=0470"
       ],
-      "id": 51
+      "id": 50
     },
     {
       "name": "Bella Abanquina TV (720p)",
@@ -1550,7 +1541,7 @@
       "urls": [
         "https://live-evg8.tv360.bitel.com.pe/bitel/bellaabanquinaSRT/playlist.m3u8"
       ],
-      "id": 52
+      "id": 51
     },
     {
       "name": "Bicolor+ Premium 2 (720p)",
@@ -1558,7 +1549,7 @@
       "urls": [
         "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium2_abr/playlist.m3u8"
       ],
-      "id": 53
+      "id": 52
     }
   ]
 }
